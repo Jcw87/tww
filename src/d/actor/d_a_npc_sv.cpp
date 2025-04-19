@@ -18,7 +18,7 @@ enum {
     TALK_FLAG_GOT_CHART = 0x20,
 };
 
-static char* l_npc_staff_id[] = { "Sv0", "Sv1", "Sv2", "Sv3" };
+static CONST char* l_npc_staff_id[] = { "Sv0", "Sv1", "Sv2", "Sv3" };
 
 static const char* l_arcname_tbl[] = { "Sv", "Sv", "Sv", "Sv" };
 
@@ -685,7 +685,7 @@ void daNpcSv_c::eventMove() {
 
 /* 00001570-00001744       .text privateCut__9daNpcSv_cFv */
 void daNpcSv_c::privateCut() {
-    static char* cut_name_tbl[] = {
+    static CONST char* cut_name_tbl[] = {
         "MES_SET", "GET_ITEM", "SET_ANGLE", "ATTENTION", "TURN_OK",
     };
 
