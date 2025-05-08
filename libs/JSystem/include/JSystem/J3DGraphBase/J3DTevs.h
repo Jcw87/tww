@@ -110,8 +110,8 @@ struct J3DTevStage {
     }
 
     void load(u32) const {
-        J3DGDWriteBPCmd(*(u32*)&mTevColorReg);
-        J3DGDWriteBPCmd(*(u32*)&mTevAlphaReg);
+        J3DGDWriteBPCmd(*(BE(u32)*)&mTevColorReg);
+        J3DGDWriteBPCmd(*(BE(u32)*)&mTevAlphaReg);
     }
 
     void getABias() const {}
@@ -260,7 +260,7 @@ struct J3DNBTScale : public J3DNBTScaleInfo {
     explicit J3DNBTScale(const J3DNBTScaleInfo& info) {
         J3DNBTScaleInfo::operator=(info);
     }
-    Vec* getScale() { return &mScale; }
+    BE(Vec)* getScale() { return &mScale; }
 };
 
 struct J3DTexCoord;

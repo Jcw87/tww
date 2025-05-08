@@ -87,8 +87,8 @@ public:
 
     JAInter::Camera* getAudioCamera() { return mAudioCamera; }
 
-    u8** getInitOnCodeSeScene() { return (u8**)mInitOnCodeSeScene; }
-    void setInitOnCodeSeScene(u32* param_0) { mInitOnCodeSeScene = param_0; }
+    OFFSET_PTR(u8)* getInitOnCodeSeScene() { return mInitOnCodeSeScene; }
+    void setInitOnCodeSeScene(BE(u32)* param_0) { mInitOnCodeSeScene = (OFFSET_PTR(u8)*)param_0; }
     void addInitOnCodeSeScene(u32 i, u32 param_1) { mInitOnCodeSeScene[i] += param_1; }
 
     void setInitDataInfo(char* i_initData) { mInitDataInfo = i_initData; }
@@ -121,7 +121,7 @@ public:
     /* 0x10 */ int field_0x10;
     /* 0x14 */ int field_0x14;
     /* 0x18 */ char* mInitDataInfo;
-    /* 0x1C */ u32* mInitOnCodeSeScene;
+    /* 0x1C */ OFFSET_PTR(u8)* mInitOnCodeSeScene;
 };
 
 #endif /* JAIBASIC_H */
