@@ -30,14 +30,45 @@ if(MSVC)
 endif()
 
 add_library(dolphin_sdk STATIC
+    src/port/gba.cpp
+    src/port/PPCArch.cpp
+    src/port/OS.cpp
+    src/port/OSAlarm.cpp
     libs/dolphin/src/os/OSAlloc.c
     libs/dolphin/src/os/OSArena.c
-    libs/dolphin/src/os/OSFont.c
+    src/port/OSCache.cpp
+    src/port/OSContext_null.cpp
+    src/port/OSError.cpp
+    src/port/OSInterrupt.cpp
+    src/port/OSLink.cpp
+    src/port/OSMessage.cpp
+    src/port/OSMemory.cpp
+    src/port/OSMutex.cpp
+    src/port/OSReboot.cpp
+    src/port/OSReset.cpp
+    src/port/OSResetSW.cpp
+    src/port/OSRtc.cpp
+    src/port/OSThread.cpp
+    src/port/OSTime.cpp
+    src/port/si.cpp
     libs/dolphin/src/mtx/mtx.c
     libs/dolphin/src/mtx/mtxvec.c
     libs/dolphin/src/mtx/mtx44.c
     libs/dolphin/src/mtx/vec.c
     libs/dolphin/src/mtx/quat.c
+    src/port/dvd.cpp
+    src/port/dvd_fs.cpp
+    src/port/dvd_iso.cpp
+    src/port/vi.cpp
+    src/port/pad.cpp
+    src/port/ai.cpp
+    src/port/ar.cpp
+    src/port/arq.cpp
+    src/port/dsp.cpp
+    src/port/card.cpp
+    src/port/gx.cpp
+    src/port/gd.cpp
+    src/port/sdk.def
 )
 target_include_directories(dolphin_sdk PUBLIC
     include
@@ -54,6 +85,7 @@ target_compile_definitions(dolphin_sdk PUBLIC
 target_link_libraries(dolphin_sdk PUBLIC ${AURORA_SDL3_TARGET})
 
 add_executable(tww
+    src/port/time.cpp
     src/m_Do/m_Do_main.cpp
     src/m_Do/m_Do_printf.cpp
     src/m_Do/m_Do_audio.cpp

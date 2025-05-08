@@ -164,7 +164,9 @@ typedef void (*DVDOptionalCommandChecker)(DVDCommandBlock* block, void (*cb)(u32
 #define DVDGetLength(fi) (fi)->length
 #define DVDGetFileInfoStatus(fi) (DVDGetCommandBlockStatus(&(fi)->block))
 
+#ifdef __MWERKS__
 vu32 __DIRegs[16] AT_ADDRESS(0xCC006000);
+#endif
 
 void DVDInit(void);
 BOOL DVDOpen(const char* filename, DVDFileInfo* fileinfo);
