@@ -23,7 +23,15 @@ typedef struct _GDLObj {
     /* 0xC */ u8* top;
 } GDLObj;  // Size: 0x10
 
+#if TARGET_PC
+#ifdef __cplusplus
+extern thread_local GDLObj* __GDCurrentDL;
+#else
+extern _Thread_local GDLObj* __GDCurrentDL;
+#endif
+#else
 extern GDLObj* __GDCurrentDL;
+#endif
 
 typedef void (*GDOverflowCallback)(void);
 

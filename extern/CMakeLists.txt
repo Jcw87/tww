@@ -1,0 +1,58 @@
+
+add_subdirectory(aurora)
+
+if (TARGET fmt)
+  set_target_properties(fmt PROPERTIES FOLDER "aurora/deps")
+endif()
+
+if (TARGET imgui)
+  set_target_properties(imgui PROPERTIES FOLDER "aurora/deps")
+endif()
+
+if (TARGET imgui_backends)
+  set_target_properties(imgui_backends PROPERTIES FOLDER "aurora/deps")
+endif()
+
+if (TARGET libzstd_static)
+  set_target_properties(libzstd_static PROPERTIES FOLDER "aurora/deps")
+endif()
+
+if (TARGET sqlite3)
+  get_property(aliased_target TARGET sqlite3 PROPERTY ALIASED_TARGET)
+  if("${aliased_target}" STREQUAL "")
+    set_target_properties(sqlite3 PROPERTIES FOLDER "aurora/deps")
+  endif()
+endif()
+
+if (TARGET TracyClient)
+  set_target_properties(TracyClient PROPERTIES FOLDER "aurora/deps")
+endif()
+
+if (TARGET xxhash)
+  set_target_properties(xxhash PROPERTIES FOLDER "aurora/deps")
+endif()
+
+target_compile_definitions(aurora_gx PRIVATE "$<$<CONFIG:DEBUG>:DEBUG>")
+
+set_target_properties(dvd_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(gfx_readback_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(gfx_recording_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(gtest PROPERTIES FOLDER "aurora/tests")
+set_target_properties(gtest_main PROPERTIES FOLDER "aurora/tests")
+set_target_properties(gx_fifo_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(gx_texture_cache_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(imgui_input_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(input_profile_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(input_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(io_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(lru_cache_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(os_alloc_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(os_time_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(os_utf_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(pad_adapter_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(present_target_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(render_worker_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(texture_replacement_streaming_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(time_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(wpad_pad_tests PROPERTIES FOLDER "aurora/tests")
+set_target_properties(wpad_tests PROPERTIES FOLDER "aurora/tests")

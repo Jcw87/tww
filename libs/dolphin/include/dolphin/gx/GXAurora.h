@@ -1,0 +1,7 @@
+#ifndef GXAURORA_H
+#define GXAURORA_H
+
+#define GX_AURORA 0x50
+#define GX_AURORA_LOAD_ARRAYBASE 0x0010
+
+#endif /* GXAURORA_H */

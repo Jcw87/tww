@@ -337,6 +337,7 @@ static inline u32 __GXReadCPCounterU32(u32 regAddrL, u32 regAddrH) {
 void GXCmd1u8(const u8 x);
 void GXCmd1u16(const u16 x);
 void GXCmd1u32(const u32 x);
+void GXCmd1u64(const u64 x);
 void GXPosition2f32(f32 x, f32 z);
 void GXPosition3f32(f32 x, f32 y, f32 z);
 void GXPosition2s8(s8 x, s8 y);
