@@ -423,6 +423,9 @@ bool daWarphr_c::_draw() {
     cXyz sp1C;
     cXyz sp10;
     csXyz sp08;
+#if TARGET_PC
+    sp1C.x = sp1C.y = sp1C.z = 0.0f;
+#endif
 
     if (demoCamera != NULL) {
         demoCamera->JSGGetViewPosition(&sp1C);
