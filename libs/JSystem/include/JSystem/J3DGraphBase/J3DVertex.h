@@ -31,6 +31,7 @@ public:
     void* getVtxNBTArray() { return mVtxNBTArray; }
     u32 getNrmNum() const { return mNrmNum; }
     u32 getVtxNum() const { return mVtxNum; }
+    u32 getColNum() const { return mColNum; }
     GXVtxAttrFmtList* getVtxAttrFmtList() { return mVtxAttrFmtList; }
 
     GXCompType getVtxPosType() const { return mVtxPosType; }

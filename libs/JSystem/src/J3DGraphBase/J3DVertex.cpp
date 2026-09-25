@@ -88,9 +88,15 @@ J3DVertexBuffer::~J3DVertexBuffer() {
 
 /* 802D9ECC-802D9EF0       .text setArray__15J3DVertexBufferCFv */
 void J3DVertexBuffer::setArray() const {
+#if TARGET_PC
+    j3dSys.setVtxPos(mCurrentVtxPos, mVtxData->getVtxNum());
+    j3dSys.setVtxNrm(mCurrentVtxNrm, mVtxData->getNrmNum());
+    j3dSys.setVtxCol(mCurrentVtxCol, mVtxData->getColNum());
+#else
     j3dSys.setVtxPos(mCurrentVtxPos);
     j3dSys.setVtxNrm(mCurrentVtxNrm);
     j3dSys.setVtxCol(mCurrentVtxCol);
+#endif
 }
 
 /* 802D9EF0-802D9FA4       .text allocTransformedVtxPosArray__15J3DVertexBufferFv */

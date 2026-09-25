@@ -13,6 +13,10 @@
 #include "dolphin/gd.h"
 #include "dolphin/types.h"
 
+#if TARGET_PC
+#include "dolphin/gx/GXAurora.h"
+#endif
+
 /* 802DD18C-802DD1FC       .text initialize__8J3DShapeFv */
 void J3DShape::initialize() {
     mMaterial = NULL;
@@ -60,6 +64,17 @@ void J3DLoadCPCmd(u8 cmd, u32 param) {
     GXCmd1u32(param);
 }
 
+#if TARGET_PC
+static void J3DLoadArrayBasePtr(GXAttr attr, void* data, u32 size, bool le) {
+    u32 idx = (attr == GX_VA_NBT) ? 1 : (attr - GX_VA_POS);
+    GXCmd1u8(GX_AURORA);
+    GXCmd1u16(GX_AURORA_LOAD_ARRAYBASE | idx);
+    GXCmd1u64((u64)data);
+    GXCmd1u32(size);
+    GXCmd1u8(le ? 1 : 0);
+}
+#endif
+
 /* 802DD308-802DD344       .text J3DLoadArrayBasePtr__F7_GXAttrPv */
 static void J3DLoadArrayBasePtr(GXAttr attr, void* data) {
     u32 idx = (attr == GX_VA_NBT) ? 1 : (attr - GX_VA_POS);
@@ -68,11 +83,26 @@ static void J3DLoadArrayBasePtr(GXAttr attr, void* data) {
 
 /* 802DD344-802DD3B4       .text loadVtxArray__8J3DShapeCFv */
 void J3DShape::loadVtxArray() const {
+#if TARGET_PC
+    // TODO: these can very easily overcount if the data isn't in F32 format
+    if (j3dSys.getVtxPos() != mVertexData->getVtxPosArray()) {
+        J3DLoadArrayBasePtr(GX_VA_POS, j3dSys.getVtxPos(), j3dSys.mVtxPosNum * sizeof(Vec), true);
+    }
+
+    if (!mHasNBT && j3dSys.getVtxNrm() != mVertexData->getVtxNrmArray()) {
+        J3DLoadArrayBasePtr(GX_VA_NRM, j3dSys.getVtxNrm(), j3dSys.mVtxNrmNum * sizeof(Vec), true);
+    }
+
+    if (j3dSys.getVtxCol() != mVertexData->getVtxColorArray(0)) {
+        J3DLoadArrayBasePtr(GX_VA_CLR0, j3dSys.getVtxCol(), j3dSys.mVtxColNum * sizeof(GXColor), true);
+    }
+#else
     J3DLoadArrayBasePtr(GX_VA_POS, j3dSys.getVtxPos());
     if (!mHasNBT) {
         J3DLoadArrayBasePtr(GX_VA_NRM, j3dSys.getVtxNrm());
     }
     J3DLoadArrayBasePtr(GX_VA_CLR0, j3dSys.getVtxCol());
+#endif
 }
 
 /* 802DD3B4-802DD3F0       .text isSameVcdVatCmd__8J3DShapeFP8J3DShape */

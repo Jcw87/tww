@@ -66,6 +66,21 @@ public:
     void* getVtxCol() { return mVtxCol; }
     void setVtxCol(GXColor* pVtxCol) { mVtxCol = pVtxCol; }
 
+#if TARGET_PC
+    void setVtxPos(void* pVtxPos, u32 num) {
+        mVtxPos = pVtxPos;
+        mVtxPosNum = num;
+    }
+    void setVtxNrm(void* pVtxNrm, u32 num) {
+        mVtxNrm = pVtxNrm;
+        mVtxNrmNum = num;
+    }
+    void setVtxCol(GXColor* pVtxCol, u32 num) {
+        mVtxCol = pVtxCol;
+        mVtxColNum = num;
+    }
+#endif
+
     void setModel(J3DModel* pModel) {
         J3D_ASSERT_NULLPTR(200, pModel);
         mModel = pModel;
@@ -89,12 +104,12 @@ public:
 
     void setModelDrawMtx(Mtx* pMtxArr) {
         mModelDrawMtx = pMtxArr;
-        GXSetArray(GX_POS_MTX_ARRAY, mModelDrawMtx, sizeof(*mModelDrawMtx));
+        GXSETARRAY(GX_POS_MTX_ARRAY, mModelDrawMtx, sizeof(Mtx) * 10, sizeof(*mModelDrawMtx), true);
     }
 
     void setModelNrmMtx(Mtx33* pMtxArr) {
         mModelNrmMtx = pMtxArr;
-        GXSetArray(GX_NRM_MTX_ARRAY, mModelNrmMtx, sizeof(*mModelNrmMtx));
+        GXSETARRAY(GX_NRM_MTX_ARRAY, mModelNrmMtx, sizeof(Mtx) * 10, sizeof(*mModelNrmMtx), true);
     }
 
     // Type 0: Opa Buffer
@@ -143,6 +158,11 @@ public:
     /* 0x110 */ void* mVtxPos;
     /* 0x114 */ void* mVtxNrm;
     /* 0x118 */ GXColor* mVtxCol;
+#if TARGET_PC
+    u32 mVtxPosNum = 0;
+    u32 mVtxNrmNum = 0;
+    u32 mVtxColNum = 0;
+#endif
     /* 0x11C */ void* field_0x11c;
     /* 0x120 */ void* field_0x120;
     /* 0x124 */ BE(Vec)* mNBTScale;
