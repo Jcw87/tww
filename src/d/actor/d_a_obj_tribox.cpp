@@ -74,14 +74,14 @@ void daObjTribox::Act_c::create_correct_after() {
 
 /* 00000A28-00000BC4       .text _create__Q211daObjTribox5Act_cFv */
 cPhs_State daObjTribox::Act_c::_create() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 00000CA4-00000D68       .text _delete__Q211daObjTribox5Act_cFv */
 bool daObjTribox::Act_c::_delete() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00000D68-00000DFC       .text set_mtx__Q211daObjTribox5Act_cFv */
@@ -331,14 +331,14 @@ void daObjTribox::Act_c::execute_correct() {
 
 /* 00003324-000033D8       .text _execute__Q211daObjTribox5Act_cFv */
 bool daObjTribox::Act_c::_execute() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 000033D8-00003538       .text _draw__Q211daObjTribox5Act_cFv */
 bool daObjTribox::Act_c::_draw() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 namespace daObjTribox {

@@ -278,20 +278,20 @@ void daNpc_Ds1_c::RoomEffectDelete() {
 
 /* 00003F20-000041D0       .text _draw__11daNpc_Ds1_cFv */
 BOOL daNpc_Ds1_c::_draw() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 000041D0-00004554       .text _execute__11daNpc_Ds1_cFv */
 BOOL daNpc_Ds1_c::_execute() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00004554-0000465C       .text _delete__11daNpc_Ds1_cFv */
 BOOL daNpc_Ds1_c::_delete() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 0000465C-0000467C       .text CheckCreateHeap__FP10fopAc_ac_c */
@@ -302,8 +302,8 @@ static BOOL CheckCreateHeap(fopAc_ac_c*) {
 
 /* 0000467C-000047BC       .text _create__11daNpc_Ds1_cFv */
 cPhs_State daNpc_Ds1_c::_create() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 00004E08-000052D4       .text CreateHeap__11daNpc_Ds1_cFv */

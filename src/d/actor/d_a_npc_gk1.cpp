@@ -258,26 +258,26 @@ void daNpc_Gk1_c::shadowDraw() {
 
 /* 00001F48-00002064       .text _draw__11daNpc_Gk1_cFv */
 BOOL daNpc_Gk1_c::_draw() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00002064-00002280       .text _execute__11daNpc_Gk1_cFv */
 BOOL daNpc_Gk1_c::_execute() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00002280-000022D4       .text _delete__11daNpc_Gk1_cFv */
 BOOL daNpc_Gk1_c::_delete() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 000022D4-00002520       .text _create__11daNpc_Gk1_cFv */
 cPhs_State daNpc_Gk1_c::_create() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 000027EC-00002AE8       .text bodyCreateHeap__11daNpc_Gk1_cFv */

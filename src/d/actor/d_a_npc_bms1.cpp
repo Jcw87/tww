@@ -238,20 +238,20 @@ void daNpc_Bms1_c::demo_end_init() {
 
 /* 000030B0-00003314       .text _draw__12daNpc_Bms1_cFv */
 BOOL daNpc_Bms1_c::_draw() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00003314-00003474       .text _execute__12daNpc_Bms1_cFv */
 BOOL daNpc_Bms1_c::_execute() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00003474-00003514       .text _delete__12daNpc_Bms1_cFv */
 BOOL daNpc_Bms1_c::_delete() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00003514-00003534       .text CheckCreateHeap__FP10fopAc_ac_c */
@@ -262,8 +262,8 @@ static BOOL CheckCreateHeap(fopAc_ac_c*) {
 
 /* 00003534-00003718       .text _create__12daNpc_Bms1_cFv */
 cPhs_State daNpc_Bms1_c::_create() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 00003CE8-000043B8       .text CreateHeap__12daNpc_Bms1_cFv */

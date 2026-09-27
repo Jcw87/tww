@@ -154,26 +154,26 @@ static cPhs_State daNpc_Kg1Create(void* i_this) {
 
 /* 00001FAC-0000203C       .text _create__11daNpc_Kg1_cFv */
 cPhs_State daNpc_Kg1_c::_create() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 00002480-0000250C       .text daNpc_Kg1Delete__FPv */
 static BOOL daNpc_Kg1Delete(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 0000250C-00002648       .text daNpc_Kg1Execute__FPv */
 static BOOL daNpc_Kg1Execute(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00002648-000027CC       .text daNpc_Kg1Draw__FPv */
 static BOOL daNpc_Kg1Draw(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 000027CC-000027D4       .text daNpc_Kg1IsDelete__FPv */

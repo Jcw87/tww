@@ -71,14 +71,14 @@ void daObjTry::Act_c::chk_appear() const {
 
 /* 00000528-000008D8       .text _create__Q28daObjTry5Act_cFv */
 cPhs_State daObjTry::Act_c::_create() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 00000C88-00000D5C       .text _delete__Q28daObjTry5Act_cFv */
 bool daObjTry::Act_c::_delete() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00000D5C-00000EA8       .text mode_restart_init__Q28daObjTry5Act_cFv */
@@ -248,14 +248,14 @@ void daObjTry::Act_c::get_water_h() {
 
 /* 00002BB4-00002DA8       .text _execute__Q28daObjTry5Act_cFv */
 bool daObjTry::Act_c::_execute() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00002DA8-00002EA4       .text _draw__Q28daObjTry5Act_cFv */
 bool daObjTry::Act_c::_draw() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 namespace daObjTry {

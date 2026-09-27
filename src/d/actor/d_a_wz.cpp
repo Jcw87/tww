@@ -44,8 +44,8 @@ static BOOL damage_ball_draw(wz_class*) {
 
 /* 00000814-000008C0       .text daWZ_Draw__FP8wz_class */
 static BOOL daWZ_Draw(wz_class*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 000008C0-000009EC       .text anm_init__FP8wz_classifUcfi */
@@ -120,8 +120,8 @@ void action_summon_dousa(wz_class*) {
 
 /* 00005B64-00006108       .text daWZ_Execute__FP8wz_class */
 static BOOL daWZ_Execute(wz_class*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00006108-00006110       .text daWZ_IsDelete__FP8wz_class */
@@ -131,8 +131,8 @@ static BOOL daWZ_IsDelete(wz_class*) {
 
 /* 00006110-0000627C       .text daWZ_Delete__FP8wz_class */
 static BOOL daWZ_Delete(wz_class*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 0000627C-00006684       .text useHeapInit__FP10fopAc_ac_c */
@@ -207,8 +207,8 @@ static cPhs_State daWZ_Create(fopAc_ac_c*) {
             /* Radius */ 15.0f,
         }},
     };
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 static actor_method_class l_daWZ_Method = {

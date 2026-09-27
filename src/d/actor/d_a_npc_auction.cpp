@@ -202,26 +202,26 @@ void daNpcAuction_c::clrEmitter() {
 
 /* 000029DC-00002A0C       .text daNpc_AuctionCreate__FPv */
 static cPhs_State daNpc_AuctionCreate(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 00002A0C-00002A70       .text daNpc_AuctionDelete__FPv */
 static BOOL daNpc_AuctionDelete(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00002A70-00002C70       .text daNpc_AuctionExecute__FPv */
 static BOOL daNpc_AuctionExecute(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00002C70-00002EB8       .text daNpc_AuctionDraw__FPv */
 static BOOL daNpc_AuctionDraw(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00002EB8-00002EC0       .text daNpc_AuctionIsDelete__FPv */

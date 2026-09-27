@@ -40,8 +40,8 @@ void daMgBoard_c::set_mtx() {
 
 /* 00000E28-00000FD8       .text _execute__11daMgBoard_cFv */
 bool daMgBoard_c::_execute() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00000FD8-00001040       .text execGameMain__11daMgBoard_cFv */
@@ -66,14 +66,14 @@ void daMgBoard_c::CursorMove() {
 
 /* 000013C4-000014C8       .text daMgBoard_Create__FPv */
 static cPhs_State daMgBoard_Create(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 000014C8-00001518       .text daMgBoard_Delete__FPv */
 static BOOL daMgBoard_Delete(void*) {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00001518-0000153C       .text daMgBoard_Draw__FPv */
@@ -83,8 +83,8 @@ static BOOL daMgBoard_Draw(void* i_this) {
 
 /* 0000153C-00001850       .text _draw__11daMgBoard_cFv */
 bool daMgBoard_c::_draw() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00001850-00001874       .text daMgBoard_Execute__FPv */

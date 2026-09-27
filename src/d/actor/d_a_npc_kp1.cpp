@@ -211,20 +211,20 @@ void daNpc_Kp1_c::shadowDraw() {
 
 /* 00001E9C-00001FA4       .text _draw__11daNpc_Kp1_cFv */
 BOOL daNpc_Kp1_c::_draw() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00001FA4-00002100       .text _execute__11daNpc_Kp1_cFv */
 BOOL daNpc_Kp1_c::_execute() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 00002100-0000215C       .text _delete__11daNpc_Kp1_cFv */
 BOOL daNpc_Kp1_c::_delete() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return true;
 }
 
 /* 0000215C-0000217C       .text CheckCreateHeap__FP10fopAc_ac_c */
@@ -235,8 +235,8 @@ static BOOL CheckCreateHeap(fopAc_ac_c*) {
 
 /* 0000217C-000022A0       .text _create__11daNpc_Kp1_cFv */
 cPhs_State daNpc_Kp1_c::_create() {
-    NOT_IMPLEMENTED;
-    return 0;
+    NOT_IMPLEMENTED_CONTINUE;
+    return cPhs_COMPLEATE_e;
 }
 
 /* 000026D0-00002B14       .text CreateHeap__11daNpc_Kp1_cFv */
