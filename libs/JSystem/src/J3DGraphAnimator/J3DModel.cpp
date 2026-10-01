@@ -436,6 +436,9 @@ void J3DModel::calcMaterial() {
 /* 802EE42C-802EE4BC       .text diff__8J3DModelFv */
 void J3DModel::diff() {
     for (u16 i = 0; i < mModelData->getMaterialNum(); i++) {
+#if TARGET_PC
+        mpMatPacket[i].setTexture(mModelData->getTexture());
+#endif
         j3dSys.setMatPacket(&mpMatPacket[i]);
         mModelData->getMaterialNodePointer(i)->diff(mDiffFlag);
     }
